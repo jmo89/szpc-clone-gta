@@ -168,7 +168,7 @@ body{
     animation: saltar 1s infinite;
 }
 
-@keyframese salatr{
+@keyframes saltar{
     0%, 100% {
         transform: translateY(0);
     }
