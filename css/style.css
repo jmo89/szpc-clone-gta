@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #0d0d1a;
+    color: #ffffff;
+    font-family: 'Questrial', sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.menu{
+    background-color: red;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.menu-conteudo{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 8px 32px
+}
