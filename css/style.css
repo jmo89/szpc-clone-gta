@@ -92,7 +92,7 @@ body{
 }
 
 .botao-primario:hover{
-    box-shadow: 0 0 10px rgba(255, 61,139, 0.65);
+    box-shadow: 0 0 28px rgba(255, 61,139, 0.65);
     transform: translateY(-2px);
 }
 
@@ -167,7 +167,7 @@ body{
     opacity: 0.7;
     animation: saltar 1s infinite;
 }
-
+33:13
 @keyframes saltar{
     0%, 100% {
         transform: translateY(0);
