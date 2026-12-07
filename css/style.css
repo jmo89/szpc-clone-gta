@@ -199,3 +199,12 @@ body{
     text-transform: uppercase;
     margin-bottom: 12px;
 }
+
+.historia-titulo{
+    font-family: 'Oswald', sans-serif;
+    font-size: 56px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #ff6a6a;
+    margin-bottom: 32px;
+}
