@@ -189,3 +189,13 @@ body{
     padding: 120px 0;
     text-align: center;
 }
+
+.rotulo{
+    font-family: 'Oswald', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #ff3d8b;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
