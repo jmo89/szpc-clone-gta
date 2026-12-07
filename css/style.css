@@ -53,7 +53,7 @@ body{
 }
 
 .capa-conteudo{
-    background-color: red;
+    background-color: #0d0d1a;
     width: 100%;
     display: flex;
     flex-direction: column;
@@ -151,14 +151,15 @@ body{
     color: #c4c0d8;
 }   
 
-.text-plataform{
+.text-plataforma
+{
     font-size: 14px;
     font-weight: 700;
 }
 
 .capa-seta{
     position:absolute;
-    bottom: 20px;
+    bottom: 0px;
     left: 0;
     right: 0;
     margin: 0 auto;
@@ -167,7 +168,7 @@ body{
     opacity: 0.7;
     animation: saltar 1s infinite;
 }
-33:13
+
 @keyframes saltar{
     0%, 100% {
         transform: translateY(0);
@@ -175,4 +176,16 @@ body{
     50%{
         transform: translateY(-8px);
     }
+}
+
+.conteudo-central{
+    background-color: green;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 32px;
+}
+
+.secao-historia{
+    padding: 120px 0;
+    text-align: center;
 }
